@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello world"
+
+  client:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello world"
