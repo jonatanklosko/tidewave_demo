@@ -1,4 +1,4 @@
-name CI
+name: CI
 
 on:
   push:
@@ -9,7 +9,7 @@ jobs:
   server:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 60
+      - run: exit 1
       - run: echo "hello world"
 
   client:
