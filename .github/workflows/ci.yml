@@ -9,6 +9,7 @@ jobs:
   server:
     runs-on: ubuntu-latest
     steps:
+      - run: sleep 60
       - run: echo "hello world"
 
   client:
