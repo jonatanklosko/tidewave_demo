@@ -1,6 +1,9 @@
 name: CI
 
+# New line
+
 on:
+  # New line
   push:
     branches: [main]
   pull_request:
