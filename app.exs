@@ -5,10 +5,10 @@ System.put_env("TIDEWAVE_DEV", "true")
 
 port = String.to_integer(System.get_env("PORT") || "9011")
 
-Mix.install([
-  {:phoenix_playground, "~> 0.1.8"},
-  {:tidewave, "~> 0.5"}
-])
+  Mix.install([
+    {:phoenix_playground, "~> 0.1.8"},
+    {:tidewave, "~> 0.5"}
+  ])
 
 defmodule DemoLive do
   use Phoenix.LiveView
