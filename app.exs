@@ -3,6 +3,9 @@ tidewave_client_url = System.get_env("TIDEWAVE_CLIENT_URL", "http://localhost:90
 Application.put_env(:tidewave, :client_url, tidewave_client_url, persistent: true)
 System.put_env("TIDEWAVE_DEV", "true")
 
+# New content here
+# New content here
+
 port = String.to_integer(System.get_env("PORT") || "9011")
 
   Mix.install([
