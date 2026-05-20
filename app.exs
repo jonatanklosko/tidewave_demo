@@ -9,7 +9,7 @@ System.put_env("TIDEWAVE_DEV", "true")
 port = String.to_integer(System.get_env("PORT") || "9011")
 
   Mix.install([
-    {:phoenix_playground, "~> 0.1.8"},
+    {:phoenix_playground, "~> 0.1.8"}, # edit
     {:tidewave, "~> 0.5"}
   ])
 
