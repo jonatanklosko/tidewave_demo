@@ -11,13 +11,12 @@ base line 6
 base line 7
 base line 8
 base line 9
-base line 10
 base line 11
 base line 12
 base line 13
 base line 14
 base line 15
-head line A changed
+head line A
 head line B
 base line 16
 base line 17
