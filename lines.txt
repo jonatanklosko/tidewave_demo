@@ -1,3 +1,6 @@
+base new 1
+base new 2
+base new 3
 line 1
 line 2
 line 3
