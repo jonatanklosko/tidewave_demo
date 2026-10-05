@@ -1,4 +1,4 @@
 line 1
-line 3 (changed 2)
+line 3 (changed 3)
 line 4
 line 6
