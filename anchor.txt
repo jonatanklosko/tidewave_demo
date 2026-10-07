@@ -17,7 +17,7 @@ base line 13
 base line 14
 base line 15
 head line A
-head line B
+head line C
 base line 16
 base line 17
 base line 18
