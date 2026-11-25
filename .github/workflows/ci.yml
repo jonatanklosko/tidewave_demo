@@ -2,7 +2,7 @@ name: CI
 
 # space added
 
-# New line
+# New line 2
 
 on:
   push:
