@@ -1,0 +1,22 @@
+name: CI
+
+# space added
+
+# New line 2
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
+      - run: echo "hello world"
+
+  client:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello world"
