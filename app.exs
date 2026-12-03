@@ -13,10 +13,27 @@ Mix.install([
 defmodule DemoLive do
   use Phoenix.LiveView
 
+  def mount(_params, _session, socket) do
+    {:ok, assign(socket, count: 0)}
+  end
+
   def render(assigns) do
     ~H"""
-    <div style="color: #fafafa;">Hello! 🔥</div>
+    <div style="color: #fafafa;">
+      <p>Hello! 🔥</p>
+      <p>Count: {@count}</p>
+      <button phx-click="inc">+1</button>
+      <button phx-click="dec">-1</button>
+    </div>
     """
+  end
+
+  def handle_event("inc", _params, socket) do
+    {:noreply, update(socket, :count, &(&1 + 1))}
+  end
+
+  def handle_event("dec", _params, socket) do
+    {:noreply, update(socket, :count, &(&1 - 1))}
   end
 end
 
