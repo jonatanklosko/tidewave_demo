@@ -16,7 +16,7 @@ jobs:
       - run: exit 1
       - run: echo "hello world"
 
-  client:
+  client: # one
     runs-on: ubuntu-latest
     steps:
       - run: echo "hello world"
